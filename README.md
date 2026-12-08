@@ -54,7 +54,7 @@ Included headline comparisons:
 
 
 ## Outputs / Manuscript headlines
-Manuscript headline tables and figures (from your draft) are included in:
+Manuscript headline tables and figures are included in:
 - `docs/manuscript-headlines.pdf`
 
 ## Privacy & data sharing
